@@ -61,7 +61,7 @@ def _generate_html(crypto_prices, timestamp):
             </tr>
             {rows}
         </table>
-        <p><small>Demo - Data from CoinDesk API</small></p>
+        <p><small>Data from CoinDesk API</small></p>
     </body>
     </html>
     """
