@@ -2,14 +2,15 @@
 
 A simple project to fetch data from an API (cryptocurrency prices) and send to a user via email. Only 220 lines of code across 3 scripts.
 
-## Architecture 
+## Architecture
 
-This app has three files, each with a clear job:
+This app has three files in the `src/` folder, each with a clear job:
 
 ```
-main.py      →  Orchestrator: loads config, calls the other modules
-fetcher.py   →  Gets data from the CoinDesk API
-notifier.py  →  Sends an HTML email via [Mailgun](https://www.mailgun.com/)
+src/
+├── main.py      →  Orchestrator: loads config, calls the other modules
+├── fetcher.py   →  Gets data from the CoinDesk API
+└── notifier.py  →  Sends an HTML email via Mailgun
 ```
 
 **The flow:**
@@ -41,7 +42,7 @@ notifier.py  →  Sends an HTML email via [Mailgun](https://www.mailgun.com/)
 
 4. **Run it**
    ```bash
-   python main.py
+   python src/main.py
    ```
 
 You'll see output like:
@@ -59,7 +60,7 @@ Email sent to you@example.com with 2 prices
 
 ## The Code
 
-### main.py
+### smain.py
 The entry point. Loads environment variables, validates config, and coordinates the workflow.
 
 ### fetcher.py

@@ -8,14 +8,15 @@ and sends them via email. No API keys required and no cloud dependencies.
 
 import os
 import sys
+from pathlib import Path
 from dotenv import load_dotenv
 
 # Import our modules
 from fetcher import fetch_crypto_prices, process_crypto_data
 from notifier import send_email_notification
 
-# Load environment variables
-load_dotenv()
+# Load environment variables from parent directory
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 # Configuration
 CRYPTO_INSTRUMENTS = os.getenv("CRYPTO_INSTRUMENTS", "BTC-USD,ETH-USD")  # Comma-separated instruments
