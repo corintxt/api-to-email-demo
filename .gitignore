@@ -1,0 +1,15 @@
+# Environment variables (contains API keys)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs
+*.log
+demo.log
+
+# OS
+.DS_Store
