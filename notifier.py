@@ -3,7 +3,6 @@
 
 import requests
 
-
 def send_email_notification(crypto_prices, timestamp, mailgun_api_key, mailgun_domain, to_email, enabled=True):
     """Send email notification with crypto price summary."""
     if not enabled or not all([mailgun_api_key, mailgun_domain, to_email]):

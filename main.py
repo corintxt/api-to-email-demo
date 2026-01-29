@@ -4,7 +4,6 @@ API to Email Demo - Main Orchestrator
 
 This is a simplified demo that fetches cryptocurrency prices from CoinDesk API
 and sends them via email. No API keys required and no cloud dependencies.
-
 """
 
 import os

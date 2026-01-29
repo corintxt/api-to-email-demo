@@ -1,6 +1,6 @@
 # API to Email Demo
 
-A simple project to fetch data from an API (cryptocurrency prices) and sends them to a user via email.
+A simple project to fetch data from an API (cryptocurrency prices) and send to a user via email. Only 220 lines of code across 3 scripts.
 
 ## Architecture 
 
