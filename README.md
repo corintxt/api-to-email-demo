@@ -60,7 +60,7 @@ Email sent to you@example.com with 2 prices
 
 ## The Code
 
-### smain.py
+### main.py
 The entry point. Loads environment variables, validates config, and coordinates the workflow.
 
 ### fetcher.py
@@ -81,5 +81,5 @@ CRYPTO_INSTRUMENTS=BTC-USD,ETH-USD,SOL-USD,DOGE-USD
 ## Requirements
 
 - Python 3.9+
-- Free Mailgun account (for sending emails)
+- [Free Mailgun account](https://signup.mailgun.com/new/signup?plan_name=dev_free) (for sending emails)
 - No API key needed for price data (CoinDesk is public)
